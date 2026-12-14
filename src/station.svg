@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 168" fill="#0c0e11">
+  <title>Sixth Street FM</title>
+  <defs>
+    <path id="s" d="M7 0H36V11H13V17H30L36 23V40L29 47H0V36H23V30H6L0 24V7Z"/>
+    <path id="t" d="M0 0H36V12H25V47H11V12H0Z"/>
+    <path id="e" d="M0 0H33V11H14V18H30V29H14V36H33V47H0Z"/>
+    <path id="r" fill-rule="evenodd" d="M0 0H30L37 7V24L30 30L39 47H24L16 31H14V47H0ZM14 11V21H24V11Z"/>
+  </defs>
+  <g transform="rotate(-5 222 84)">
+    <path fill="#0c0e11" stroke="#faf9e9" stroke-linejoin="round" stroke-width="7"
+      d="M126 35H166L171 19H414L399 78H407L386 149H264L267 140H151L144 146H93Z"/>
+    <g transform="translate(176 28) skewX(-13)">
+      <g fill="#fcfbe9">
+        <use href="#s"/>
+        <path d="M40 0H55V47H40ZM58 0H73L79 13L86 0H101L88 23L101 47H85L79 34L72 47H57L71 23Z"/>
+        <use href="#t" x="102"/>
+        <path d="M142 0H156V17H167V0H181V47H167V29H156V47H142Z"/>
+      </g>
+      <path fill="#ff7234" d="M185 3H230V46H185Z"/>
+      <path d="M189 12H204V18H196V22H203V28H196V37H189ZM206 12H212L216 21L220 12H226V37H220V25L216 33L212 25V37H206Z"/>
+    </g>
+    <g fill="#d3fa38" transform="translate(162 81) skewX(-13)">
+      <use href="#s"/>
+      <use href="#t" x="39"/>
+      <use href="#r" x="78"/>
+      <use href="#e" x="119"/>
+      <use href="#e" x="155"/>
+      <use href="#t" x="191"/>
+    </g>
+    <path fill="#ff7234" d="M282 133H380L377 142H304Z"/>
+    <path fill="#f9faef" d="M390 84H421L388 91ZM387 96H404L385 103Z"/>
+  </g>
+  <g transform="rotate(-10 88 89)" stroke="#0c0e11" stroke-linejoin="round">
+    <path fill="#f8f8eb" stroke="#f8f8eb" stroke-width="15" d="M23 68Q29 10 91 16Q143 16 148 75L158 83V115L128 121L120 140H42L34 119H15L11 78Z"/>
+    <path fill="none" stroke-width="16" d="M25 87Q21 16 87 16Q149 16 146 87"/>
+    <path fill="none" stroke="#ff7336" stroke-width="6" d="M25 83Q25 15 87 15Q145 15 145 83"/>
+    <path fill="#d3fa38" stroke-width="8" d="M34 54L45 44H127L140 56V123L129 137H41L32 125Z"/>
+    <rect x="42" y="55" width="88" height="52" rx="22" stroke="none"/>
+    <g fill="#fbfbea" stroke="none">
+      <path d="M58 83L72 65H81L68 82H78L60 100H53L65 83Z"/>
+      <path d="M93 83L107 65H116L103 82H113L95 100H88L100 83Z"/>
+    </g>
+    <path d="M57 135L64 116H108L115 135Z" stroke-width="6"/>
+    <path stroke="#fffcec" stroke-width="4" d="M71 125H76M95 125H100"/>
+    <g fill="#ff7234" stroke-width="8">
+      <rect x="11" y="72" width="25" height="44" rx="10"/>
+      <rect x="135" y="72" width="25" height="44" rx="10"/>
+    </g>
+    <path stroke="#fffbe9" stroke-width="4" d="M20 83V98M151 83V98"/>
+  </g>
+  <path fill="#ff7836" stroke="#111215" stroke-width="3" d="M33 12L41 30L60 33L42 40L37 60L29 42L9 39L27 31Z"/>
+  <path fill="#fffce8" d="M120 11L124 23L137 26L125 31L122 43L117 31L104 28L116 23Z"/>
+</svg>

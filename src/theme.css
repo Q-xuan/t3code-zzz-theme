@@ -1,0 +1,217 @@
+/* Sixth Street FM. Keep all decorative paint inside the app's own surfaces. */
+:root {
+  --fm-ink: #101114;
+  --fm-lime: #d3fa38;
+  --fm-orange: #ff7436;
+  --fm-panel: #e7e8e1;
+  --fm-dot: #20222415;
+  --fm-groove: #39382c0c;
+  --fm-shadow: #101114;
+  --fm-type: #293300;
+  --fm-inline: #005578;
+  --fm-inline-bg: #def0f4;
+  --fm-vinyl: 0.24;
+}
+:root.dark {
+  --fm-panel: #282a2f;
+  --fm-vinyl: 0.65;
+  --fm-dot: #ffffff17;
+  --fm-groove: #ffffff09;
+  --fm-shadow: #070809;
+  --fm-type: #d3fa38;
+  --fm-inline: #93e0ff;
+  --fm-inline-bg: #213039;
+}
+
+@media (forced-colors: none) {
+  /* The selected station takes the bright ink. Status icons keep their own colors. */
+  [data-app-sidebar] [data-slot="sidebar-inner"] {
+    background-image:
+      linear-gradient(158deg, transparent 18%, var(--app-theme-sidebar) 45% 73%, transparent 102%),
+      radial-gradient(var(--fm-dot) 0.85px, transparent 1px);
+    background-size: 100% 100%, 5px 5px;
+    box-shadow: inset -2px 0 var(--fm-shadow);
+  }
+  [data-thread-item] [data-sidebar-row] {
+    border-radius: 14px;
+  }
+  [data-thread-item] [data-testid="sidebar-row-card"]:not([aria-current]):not(:hover):not(:focus-visible) {
+    background-image: linear-gradient(115deg, color-mix(in srgb, var(--app-theme-sidebar-control-surface) 65%, transparent), transparent);
+    box-shadow: inset 0 0 0 1px var(--app-theme-sidebar-border);
+  }
+  [data-thread-item] [aria-current]:not([aria-current="false"]) {
+    --contrast-foreground: var(--fm-ink);
+    --contrast-sidebar-foreground: var(--fm-ink);
+    --contrast-sidebar-muted-foreground: #3b451e;
+    --contrast-secondary-label: #3b451e;
+    --contrast-muted-foreground: #3b451e;
+    --sidebar-row-active: var(--fm-lime);
+    color: var(--fm-ink);
+    background-color: var(--fm-lime);
+    background-image:
+      linear-gradient(123deg, transparent 70%, #fffff55c 70% 74%, transparent 74% 76%, #fffff53d 76% 87%, transparent 87%),
+      linear-gradient(110deg, #deff48, #cafa29);
+    box-shadow: inset 0 0 0 2px var(--fm-ink), 0 2px var(--fm-shadow);
+  }
+  [data-thread-item] [aria-current="page"] span[dir] {
+    color: var(--fm-ink);
+    font-weight: 800;
+    letter-spacing: -0.012em;
+  }
+  [data-thread-item] [aria-current]:focus-visible {
+    outline: 2px solid var(--fm-orange);
+    outline-offset: 1px;
+  }
+
+  /* The mark is a flex item, so it never covers a thread or a footer control. */
+  @media (min-width: 900px) and (min-height: 720px) {
+    [data-app-sidebar] [data-slot="sidebar-footer"]::before {
+      content: "";
+      pointer-events: none;
+      display: block;
+      flex: none;
+      height: clamp(58px, 8.4vh, 90px);
+      background: url("station.svg") center / contain no-repeat;
+      margin-block: 4px;
+    }
+  }
+
+  html[data-theme-id] [data-chat-header] {
+    background-image:
+      linear-gradient(115deg, var(--fm-orange) 0 36%, transparent 36% 39%, var(--fm-lime) 39% 87%, transparent 87% 90%, var(--fm-lime) 90% 95%, transparent 95%),
+      repeating-linear-gradient(122deg, transparent 0 6px, var(--fm-groove) 6px 9px);
+    background-position: left bottom, right top;
+    background-size: 132px 5px, auto;
+    background-repeat: no-repeat, repeat;
+    box-shadow: inset 0 -2px var(--fm-shadow);
+  }
+  [data-chat-header] [data-slot="workspace-breadcrumb-text"] {
+    font-weight: 800;
+    letter-spacing: -0.018em;
+  }
+  [data-chat-header] [aria-current] [data-slot="workspace-breadcrumb-text"] {
+    font-style: italic;
+  }
+  [data-panel-layout-controls] [aria-pressed="true"]:not(:disabled),
+  [data-workspace-titlebar-controls] [aria-pressed="true"]:not(:disabled) {
+    background-color: var(--fm-lime) !important;
+    color: var(--fm-ink) !important;
+    border-radius: 50%;
+    box-shadow: 0 0 0 2px var(--fm-ink);
+  }
+
+  /* The record only fits in a spare right gutter. A full-width chat leaves none. */
+  [data-chat-column] [data-chat-canvas]::before {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+    inset: 0;
+    background: radial-gradient(var(--fm-dot) 1px, transparent 1.2px) 0 0 / 6px 6px;
+    mask-image: linear-gradient(114deg, #000, transparent 12% 78%, #000);
+  }
+  @media (min-width: 1100px) and (min-height: 640px) {
+    [data-chat-column] [data-chat-canvas]::after {
+      content: "";
+      position: absolute;
+      pointer-events: none;
+      right: 0;
+      bottom: 5%;
+      --fm-gutter: calc((100% - var(--chat-content-max-width, 100%) + var(--chat-lane-inset-end, 0px) - var(--chat-lane-inset-start, 0px)) / 2);
+      width: clamp(0px, var(--fm-gutter) - 2.75rem, min(274px, 31vh));
+      aspect-ratio: 1 / 1.41;
+      max-height: 48%;
+      background: url("record.svg") left center / auto 100% no-repeat;
+      opacity: var(--fm-vinyl);
+      z-index: 0;
+    }
+  }
+  [data-thread-details-card] {
+    border-radius: 18px;
+    box-shadow: 0 0 0 2px var(--fm-shadow), 0 4px var(--fm-shadow);
+    background-image: linear-gradient(120deg, transparent 0 60%, var(--fm-orange) 60% 68%, transparent 68% 71%, var(--fm-orange) 71% 93%, transparent 93%);
+    background-position: right 14px top;
+    background-size: 134px 4px;
+    background-repeat: no-repeat;
+  }
+
+  /* A sender tag on the right, outside the text column. */
+  [data-user-message-bubble] {
+    border-radius: 19px 19px 5px 19px;
+    background-image: linear-gradient(115deg, transparent 28%, var(--fm-orange) 28% 45%, transparent 45% 54%, var(--fm-orange) 54% 100%);
+    background-repeat: no-repeat;
+    background-position: right 2px bottom 2px;
+    background-size: 39px 5px;
+    box-shadow: inset 0 0 0 2px var(--fm-shadow), 0 2px var(--fm-shadow);
+  }
+  [data-message-role="assistant"] .chat-markdown :is(h1, h2, h3) {
+    font-weight: 850;
+    font-style: italic;
+    letter-spacing: -0.025em;
+    color: var(--app-theme-text);
+  }
+  [data-message-role="assistant"] .chat-markdown :is(h1, h2, h3)::before {
+    content: "";
+    display: inline-block;
+    width: 0.56em;
+    height: 0.85em;
+    margin-inline: 0.12em 0.5em;
+    transform: skewX(-18deg);
+    background: linear-gradient(90deg, var(--fm-orange) 0 30%, transparent 30% 45%, var(--fm-type) 45%);
+    vertical-align: -0.035em;
+  }
+  [data-message-role="assistant"] .chat-markdown a:not(:has([data-slot])) {
+    color: var(--app-theme-update-foreground);
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+  }
+  [data-message-role="assistant"] .chat-markdown li::marker {
+    color: var(--app-theme-accent);
+    font-weight: 800;
+  }
+  [data-message-role="assistant"] .chat-markdown :not(pre) > code {
+    color: var(--fm-inline);
+    background: var(--fm-inline-bg);
+    border-radius: 5px;
+  }
+  html[data-theme-id] .chat-markdown .chat-markdown-codeblock {
+    border-radius: 14px;
+    box-shadow: 0 0 0 2px var(--fm-shadow), 0 4px var(--fm-shadow);
+  }
+  html[data-theme-id] .chat-markdown .chat-markdown-codeblock-header {
+    padding-bottom: 3px;
+    background:
+      repeating-linear-gradient(118deg, var(--fm-groove) 0 4px, transparent 4px 8px),
+      var(--fm-panel);
+    box-shadow: inset 0 -2px var(--fm-shadow);
+  }
+
+  [data-chat-composer-main-surface] {
+    border-radius: 21px;
+    box-shadow: 0 0 0 2px var(--fm-shadow), 0 5px var(--fm-shadow);
+  }
+  [data-chat-composer-main-surface]:focus-within {
+    box-shadow: 0 0 0 2px var(--app-theme-focus), 0 5px var(--fm-shadow);
+  }
+  [data-chat-composer-surface] {
+    border-radius: inherit;
+    background-image: repeating-linear-gradient(115deg, var(--fm-ink) 0 4px, var(--fm-lime) 4px 10px);
+    background-size: 75px 5px;
+    background-position: right 25px top;
+    background-repeat: no-repeat;
+  }
+  [data-chat-composer-form] button[type="submit"]:enabled {
+    box-shadow: 0 0 0 2px var(--fm-ink), 0 3px var(--fm-ink);
+  }
+  [data-chat-composer-form] button[type="submit"]:disabled {
+    color: var(--app-theme-accent);
+    background-color: var(--app-theme-accent-surface);
+    box-shadow: inset 0 0 0 1px var(--app-theme-accent);
+  }
+  [data-thread-terminal-drawer] {
+    border-top: 2px solid var(--fm-shadow);
+  }
+  :is([data-slot="menu-popup"], [data-slot="select-popup"], [data-slot="popover-popup"], [data-slot="dialog-popup"]) {
+    border-radius: 14px;
+    box-shadow: 0 0 0 2px var(--fm-shadow), 0 4px var(--fm-shadow), 0 12px 30px #0003;
+  }
+}

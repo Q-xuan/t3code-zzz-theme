@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-285 -285 570 570">
+  <defs>
+    <linearGradient id="sheen" x2="1" y2=".6">
+      <stop stop-color="#707479"/>
+      <stop offset=".25" stop-color="#15171b"/>
+      <stop offset=".45" stop-color="#08090c"/>
+      <stop offset=".72" stop-color="#282a31"/>
+      <stop offset=".92" stop-color="#090a0b"/>
+    </linearGradient>
+    <path id="ticks" d="M0-264V-255M7-264V-259M14-264V-259M21-263V-258M28-262V-257M35-262V-257M41-260V-255M48-259V-254M55-258V-253M62-256V-251"/>
+    <g id="track">
+      <use href="#ticks"/>
+      <use href="#ticks" transform="rotate(15)"/>
+      <use href="#ticks" transform="rotate(30)"/>
+      <use href="#ticks" transform="rotate(45)"/>
+      <use href="#ticks" transform="rotate(60)"/>
+      <use href="#ticks" transform="rotate(75)"/>
+    </g>
+    <g id="grooves">
+      <circle r="110"/><circle r="115"/><circle r="120"/><circle r="125"/>
+      <circle r="130"/><circle r="135"/><circle r="140"/><circle r="145"/>
+      <circle r="150"/><circle r="155"/><circle r="160"/><circle r="165"/>
+    </g>
+  </defs>
+  <circle r="279" fill="url(#sheen)" stroke="#060708" stroke-width="8"/>
+  <path fill="#b2bac4" opacity=".12" d="M0 0L-226-154A274 274 0 0 1-133-239ZM0 0L226 154A274 274 0 0 1 133 239Z"/>
+  <path fill="#ccd1d9" opacity=".12" d="M0 0L-107-251A274 274 0 0 1-93-257ZM0 0L107 251A274 274 0 0 1 93 257Z"/>
+  <g fill="none" stroke="#9b9ca4">
+    <g stroke-width="2">
+      <use href="#track"/><use href="#track" transform="rotate(90)"/>
+      <use href="#track" transform="rotate(180)"/><use href="#track" transform="rotate(270)"/>
+    </g>
+    <g opacity=".44">
+      <circle r="272"/><circle r="245"/><circle r="239"/><circle r="232"/>
+      <use href="#grooves"/><use href="#grooves" transform="scale(1.36)"/>
+      <circle r="102"/><circle r="96"/>
+    </g>
+  </g>
+  <circle fill="#d3fa38" r="87"/>
+  <g transform="rotate(-15)">
+    <path fill="#131518" fill-rule="evenodd" d="M-58-35H-5V36H-58ZM-38-19V20H-25V-19ZM5-35H57V-18H26V-8H58V36H5ZM26 6V20H38V6Z"/>
+    <path d="M-35-48H35M-35 49H-13M-7 49H35" fill="none" stroke="#131518" stroke-width="5"/>
+    <path fill="#ff6f21" d="M-8-81H8L0-66Z"/>
+  </g>
+  <circle fill="#07080a" stroke="#fff" stroke-width="2" r="9"/>
+</svg>
