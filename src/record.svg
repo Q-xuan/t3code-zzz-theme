@@ -1,46 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-285 -285 570 570">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 480">
   <defs>
-    <linearGradient id="sheen" x2="1" y2=".6">
-      <stop stop-color="#707479"/>
-      <stop offset=".25" stop-color="#15171b"/>
-      <stop offset=".45" stop-color="#08090c"/>
-      <stop offset=".72" stop-color="#282a31"/>
-      <stop offset=".92" stop-color="#090a0b"/>
+    <linearGradient id="f" x2="0.4" y2="1">
+      <stop stop-color="#414246"/><stop offset=".42" stop-color="#151619"/><stop offset="1" stop-color="#08090a"/>
     </linearGradient>
-    <path id="ticks" d="M0-264V-255M7-264V-259M14-264V-259M21-263V-258M28-262V-257M35-262V-257M41-260V-255M48-259V-254M55-258V-253M62-256V-251"/>
-    <g id="track">
-      <use href="#ticks"/>
-      <use href="#ticks" transform="rotate(15)"/>
-      <use href="#ticks" transform="rotate(30)"/>
-      <use href="#ticks" transform="rotate(45)"/>
-      <use href="#ticks" transform="rotate(60)"/>
-      <use href="#ticks" transform="rotate(75)"/>
-    </g>
-    <g id="grooves">
-      <circle r="110"/><circle r="115"/><circle r="120"/><circle r="125"/>
-      <circle r="130"/><circle r="135"/><circle r="140"/><circle r="145"/>
-      <circle r="150"/><circle r="155"/><circle r="160"/><circle r="165"/>
-    </g>
+    <path id="star" d="M0-22L5-5L20 0L4 6L0 22L-5 6L-20 0L-5-5Z"/>
   </defs>
-  <circle r="279" fill="url(#sheen)" stroke="#060708" stroke-width="8"/>
-  <path fill="#b2bac4" opacity=".12" d="M0 0L-226-154A274 274 0 0 1-133-239ZM0 0L226 154A274 274 0 0 1 133 239Z"/>
-  <path fill="#ccd1d9" opacity=".12" d="M0 0L-107-251A274 274 0 0 1-93-257ZM0 0L107 251A274 274 0 0 1 93 257Z"/>
-  <g fill="none" stroke="#9b9ca4">
-    <g stroke-width="2">
-      <use href="#track"/><use href="#track" transform="rotate(90)"/>
-      <use href="#track" transform="rotate(180)"/><use href="#track" transform="rotate(270)"/>
+  <!-- Pressing with a cut-out 06 label -->
+  <g transform="translate(267 287) rotate(-16)">
+    <circle r="189" fill="#0b0b0d" stroke="#040406" stroke-width="6"/>
+    <circle r="181" fill="none" stroke="#67676a" stroke-width="2"/>
+    <circle r="170" fill="none" stroke="#48484d" stroke-width="5" stroke-dasharray="2 5"/>
+    <path fill="#ffffff12" d="M0 0L-168 65Q-153 101-131 123ZM0 0L-115 138L-104 146Z"/>
+    <g fill="none" stroke="#434449">
+      <circle r="159"/><circle r="152"/><circle r="145"/><circle r="138"/><circle r="129"/>
+      <circle r="122"/><circle r="115"/><circle r="108"/><circle r="101"/><circle r="94"/>
+      <circle r="87"/><circle r="80"/>
     </g>
-    <g opacity=".44">
-      <circle r="272"/><circle r="245"/><circle r="239"/><circle r="232"/>
-      <use href="#grooves"/><use href="#grooves" transform="scale(1.36)"/>
-      <circle r="102"/><circle r="96"/>
+    <circle r="68" fill="#e1ef29"/>
+    <path fill-rule="evenodd" fill="#101014" d="M-47-28H-4V29H-47ZM-32-15V16H-20V-15ZM4-28H46V-15H20V-6H46V29H4ZM20 5V16H31V5Z"/>
+    <path stroke="#141416" stroke-width="4" d="M-25-39H25M-26 40H-9M-4 40H26"/>
+    <circle r="7" fill="#141416" stroke="#fefff4" stroke-width="2"/>
+  </g>
+  <!-- A receiver with two telescoping aerials, a CRT face and monitor headphones. -->
+  <g stroke-linejoin="round" stroke-linecap="round" stroke="#0a0b0d" transform="translate(136 199) rotate(-12)">
+    <path stroke="#fffdea" stroke-width="15" d="M-74-33Q-71-57-48-68L-57-141L-36-153L-21-145L-8-80L22-73L68-146L91-134L61-48L78-25L98-15L95 26L72 37L58 58L47 83L40 111L-20 118L-48 92L-57 54L-70 31L-93 19L-94-18Z"/>
+    <g fill="#18191d" stroke-width="9">
+      <path d="M-37-51L-57-141L-38-152L-23-146L-4-53Z"/>
+      <path d="M19-59L68-146L91-134L58-41Z"/>
     </g>
+    <path fill="#dbe930" stroke="none" d="M-47-137L-34-141L-27-119L-42-115ZM50-98L70-135L79-130L61-95Z"/>
+    <path fill="#ff6426" stroke="none" d="M-41-108L-25-113L-20-98L-36-94Z"/>
+    <path fill="none" stroke="#858789" stroke-width="3" d="M-32-86L-19-90M48-88L61-82"/>
+    <path fill="#232429" stroke-width="10" d="M-48 26L-52 74Q-50 104-21 115L38 108Q50 93 43 43Z"/>
+    <path fill="#f6f4df" stroke-width="6" d="M-26 40L31 43L23 97L-15 99Z"/>
+    <path fill="#090a0b" d="M-12 71H14V85H-12Z"/>
+    <path fill="none" stroke="#fa681f" stroke-width="3" d="M-6 78H7"/>
+    <path fill="none" stroke-width="18" d="M-80-4Q-80-78 0-78T79-2"/>
+    <path fill="none" stroke="#ff702c" stroke-width="7" d="M-80-4Q-80-78 0-78T79-2"/>
+    <path fill="none" stroke="#ffbc7d" stroke-width="3" d="M-68-48Q-52-69-24-73"/>
+    <rect x="-72" y="-61" width="148" height="118" rx="44" fill="#efefda" stroke-width="9"/>
+    <path fill="#aaa99d" stroke="none" d="M-58 32Q-45 49-17 49H30Q62 46 69 13L35 29Z"/>
+    <rect x="-58" y="-46" width="126" height="82" rx="32" fill="url(#f)" stroke-width="8"/>
+    <path d="M-44-21Q-39-36-19-36H10" fill="none" stroke="#60636b" stroke-width="4"/>
+    <path fill="#edff46" stroke="none" d="M-25-13L-6-19L-15 11L-35 16ZM11-17L38-8L36 4L10-4L5 4L0-1Z"/>
+    <path stroke="#f3fc63" stroke-width="5" fill="none" d="M-6 14L1 17L9 13"/>
+    <path stroke="#ff6a30" stroke-width="4" d="M-43 19L-39 16M31 12L35 9M40 12L44 9"/>
+    <g stroke-width="8">
+      <rect x="-97" y="-28" width="33" height="56" rx="14" fill="#ff6c23"/>
+      <rect x="68" y="-30" width="33" height="59" rx="14" fill="#ff6c23"/>
+      <path fill="#232426" d="M-61 52Q-66 69-46 83L-22 64L-36 49ZM31 47L52 42L68 70L45 85L27 67Z"/>
+    </g>
+    <path stroke="#ffdf98" stroke-width="4" d="M-86-13V6M89-15V2"/>
+    <path stroke="#ebf334" stroke-width="6" d="M-53 64L-40 56M40 56L46 67"/>
+    <path fill="#ff7326" stroke-width="5" d="M-3-64L20-71L14-59L25-57L0-43L4-56L-7-56Z"/>
   </g>
-  <circle fill="#d3fa38" r="87"/>
-  <g transform="rotate(-15)">
-    <path fill="#131518" fill-rule="evenodd" d="M-58-35H-5V36H-58ZM-38-19V20H-25V-19ZM5-35H57V-18H26V-8H58V36H5ZM26 6V20H38V6Z"/>
-    <path d="M-35-48H35M-35 49H-13M-7 49H35" fill="none" stroke="#131518" stroke-width="5"/>
-    <path fill="#ff6f21" d="M-8-81H8L0-66Z"/>
+  <g fill="#edff3d" stroke="#111113" stroke-width="4">
+    <use href="#star" transform="translate(60 98) rotate(-14)"/>
+    <use href="#star" transform="translate(261 119) scale(.69)"/>
+    <path fill="#ff6e23" d="M29 281L56 265L55 279L83 277L40 308L43 288Z"/>
   </g>
-  <circle fill="#07080a" stroke="#fff" stroke-width="2" r="9"/>
+  <path fill="#fffdea" d="M236 79L266 53L276 65ZM244 90L283 80L285 91Z"/>
 </svg>

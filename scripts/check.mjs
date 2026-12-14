@@ -1,13 +1,25 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
-const theme = JSON.parse(readFileSync(new URL("../themes/sixth-street-fm.json", import.meta.url)));
+const file = readFileSync(new URL("../themes/sixth-street-fm.json", import.meta.url));
+const theme = JSON.parse(file);
+assert.ok(file.length <= 24 * 1024, "Keep the complete theme within 24 KiB");
 assert.equal(theme.version, 1);
 assert.equal(theme.id, "sixth-street-fm");
 assert.equal(theme.appearance, "dark");
 assert.deepEqual(Object.keys(theme.variants), ["light"]);
 assert.ok(theme.css.length > 0 && theme.css.length <= 100_000);
 assert.doesNotMatch(theme.css, /@import|image-set\s*\(|url\s*\((?!["']?data:image\/svg\+xml)/i);
+// Keep the two illustrations static, with no ambient motion or filtered layers.
+assert.doesNotMatch(theme.css, /@(?:-webkit-)?keyframes|\b(?:(?:backdrop-)?filter|mask(?:-image)?|will-change|animation[\w-]*|transition[\w-]*)\s*:/i);
+const images = [...theme.css.matchAll(/url\("data:image\/svg\+xml;base64,([\w+/=]+)"\)/g)];
+assert.equal(images.length, 2);
+for (const [, encoded] of images) {
+  const svg = Buffer.from(encoded, "base64").toString("utf8");
+  assert.match(svg, /^<svg\b[\s\S]*<\/svg>$/);
+  assert.doesNotMatch(svg, /<(?:animate\w*|set|filter|image|script|foreignObject)\b/i);
+}
+console.log(file.length + " bytes, " + images.length + " static SVGs");
 
 function luminance(hex) {
   assert.match(hex, /^#[0-9a-f]{6}$/i);

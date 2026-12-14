@@ -4,10 +4,12 @@ import { readFileSync, writeFileSync } from "node:fs";
 const file = path => new URL("../" + path, import.meta.url);
 const { colors, syntax } = JSON.parse(readFileSync(file("src/palette.json"), "utf8"));
 const css = readFileSync(file("src/theme.css"), "utf8").trim()
+  .replace(/\/\*[\s\S]*?\*\//g, "")
+  .replace(/\s+/g, " ")
+  .replace(/\s*([{};])\s*/g, "$1")
   .replace(/url\("([a-z]+\.svg)"\)/g, (_, name) => {
     const svg = readFileSync(file("src/" + name), "utf8").trim().replace(/>\s+</g, "><");
-    const encoded = encodeURIComponent(svg).replaceAll("(", "%28").replaceAll(")", "%29");
-    return 'url("data:image/svg+xml,' + encoded + '")';
+    return 'url("data:image/svg+xml;base64,' + Buffer.from(svg).toString("base64") + '")';
   });
 
 function select(pairs, side, style = false) {
@@ -29,7 +31,7 @@ const theme = {
   name: "Sixth Street FM",
   appearance: "dark",
   author: "Q-xuan",
-  description: "A late shift on Sixth Street. Carbon black, acid lime and orange tape, with a warm paper day mode. An unofficial Zenless Zone Zero theme.",
+  description: "An unofficial Zenless Zone Zero theme. Sixth Street radio, lemon-yellow controls and blue chat bubbles. Dark and light modes.",
   colors: select(colors, 0),
   variants: { light: select(colors, 1) },
   syntax: { dark: select(syntax, 0, true), light: select(syntax, 1, true) },
