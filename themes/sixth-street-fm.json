@@ -1,0 +1,325 @@
+{
+  "version": 1,
+  "id": "sixth-street-fm",
+  "name": "Sixth Street FM",
+  "appearance": "dark",
+  "author": "Q-xuan",
+  "description": "A late shift on Sixth Street. Carbon black, acid lime and orange tape, with a warm paper day mode. An unofficial Zenless Zone Zero theme.",
+  "colors": {
+    "canvas": "#191a1d",
+    "chrome": "#101113",
+    "toolbar": "#111214",
+    "toolbarForeground": "#f7f8ef",
+    "toolbarBorder": "#383a40",
+    "toolbarControl": "#292b30",
+    "toolbarControlForeground": "#f1f2ec",
+    "toolbarControlHover": "#41444a",
+    "surface": "#232528",
+    "surfaceRaised": "#2b2d31",
+    "surfaceOverlay": "#25272b",
+    "text": "#f0f0ed",
+    "textMuted": "#b2b5bc",
+    "border": "#3d4045",
+    "input": "#55585d",
+    "focus": "#d3fa38",
+    "accent": "#d3fa38",
+    "accentForeground": "#15180b",
+    "secondary": "#33353a",
+    "secondaryForeground": "#f5f5ed",
+    "muted": "#2a2b30",
+    "mutedForeground": "#b7bac0",
+    "placeholder": "#a7aab0",
+    "secondaryLabel": "#bfc1c6",
+    "iconMuted": "#a9adb4",
+    "error": "#ff808c",
+    "errorForeground": "#ff9da6",
+    "errorSurface": "#421f2b",
+    "warning": "#ffaa64",
+    "warningForeground": "#ffc486",
+    "warningSurface": "#3d2a1d",
+    "update": "#78dfff",
+    "updateForeground": "#91e4ff",
+    "updateSurface": "#143341",
+    "accentSurface": "#343d23",
+    "accentSurfaceForeground": "#e1fc7d",
+    "messageSurface": "#303237",
+    "messageForeground": "#f9f9f4",
+    "messageAction": "#d3fa38",
+    "messageActionForeground": "#0e100b",
+    "messageActionHover": "#e6ff71",
+    "codeBackground": "#101114",
+    "codeForeground": "#e7e8e3",
+    "searchMatchBackground": "#574024",
+    "searchMatchForeground": "#fff7de",
+    "searchMatchActiveBackground": "#d3fa38",
+    "searchMatchActiveForeground": "#12140c",
+    "sidebar": "#101113",
+    "sidebarForeground": "#e9eae5",
+    "sidebarMutedForeground": "#b0b3b9",
+    "sidebarControlSurface": "#202125",
+    "sidebarRowHover": "#27292d",
+    "sidebarRowActive": "#333c21",
+    "sidebarRowSelected": "#293337",
+    "sidebarBorder": "#37393d",
+    "terminalBackground": "#101114",
+    "terminalForeground": "#e3e6e2",
+    "terminalCursor": "#d3fa38",
+    "terminalSelection": "#3e4b28",
+    "terminalScrollbar": "#484b51",
+    "terminalScrollbarHover": "#73777e"
+  },
+  "variants": {
+    "light": {
+      "canvas": "#f4f3ed",
+      "chrome": "#e7e7df",
+      "toolbar": "#fcfbf6",
+      "toolbarForeground": "#18191b",
+      "toolbarBorder": "#c6c7bd",
+      "toolbarControl": "#e7e8df",
+      "toolbarControlForeground": "#232526",
+      "toolbarControlHover": "#d8dbcd",
+      "surface": "#fffef9",
+      "surfaceRaised": "#ffffff",
+      "surfaceOverlay": "#fffefa",
+      "text": "#222225",
+      "textMuted": "#5a5b5e",
+      "border": "#cecfc6",
+      "input": "#a4a59e",
+      "focus": "#536901",
+      "accent": "#475f04",
+      "accentForeground": "#fffff4",
+      "secondary": "#e1e2d9",
+      "secondaryForeground": "#222326",
+      "muted": "#e8e9e1",
+      "mutedForeground": "#54565b",
+      "placeholder": "#5e6064",
+      "secondaryLabel": "#51535a",
+      "iconMuted": "#565a60",
+      "error": "#b31e43",
+      "errorForeground": "#a80a36",
+      "errorSurface": "#ffe0e7",
+      "warning": "#984400",
+      "warningForeground": "#863700",
+      "warningSurface": "#ffe9cc",
+      "update": "#045d92",
+      "updateForeground": "#004e78",
+      "updateSurface": "#d6effc",
+      "accentSurface": "#e0efaa",
+      "accentSurfaceForeground": "#293900",
+      "messageSurface": "#fffffb",
+      "messageForeground": "#1c1d1f",
+      "messageAction": "#d0f72d",
+      "messageActionForeground": "#11130b",
+      "messageActionHover": "#b8e20b",
+      "codeBackground": "#fffefa",
+      "codeForeground": "#262729",
+      "searchMatchBackground": "#fce2ab",
+      "searchMatchForeground": "#332006",
+      "searchMatchActiveBackground": "#d0f72d",
+      "searchMatchActiveForeground": "#13170b",
+      "sidebar": "#e6e7df",
+      "sidebarForeground": "#212222",
+      "sidebarMutedForeground": "#555759",
+      "sidebarControlSurface": "#f8f8f2",
+      "sidebarRowHover": "#f3f4eb",
+      "sidebarRowActive": "#d8ef85",
+      "sidebarRowSelected": "#cfdfde",
+      "sidebarBorder": "#bfc1b7",
+      "terminalBackground": "#fffefa",
+      "terminalForeground": "#222327",
+      "terminalCursor": "#4c6100",
+      "terminalSelection": "#d9eba1",
+      "terminalScrollbar": "#b9bcb3",
+      "terminalScrollbarHover": "#82857f"
+    }
+  },
+  "syntax": {
+    "dark": {
+      "foreground": {
+        "color": "#e7e8e3"
+      },
+      "comment": {
+        "color": "#989fa8",
+        "font_style": "italic"
+      },
+      "string": {
+        "color": "#c0e683"
+      },
+      "string.escape": {
+        "color": "#ffbb70"
+      },
+      "string.regex": {
+        "color": "#ffa2be"
+      },
+      "number": {
+        "color": "#ffaa68"
+      },
+      "boolean": {
+        "color": "#ffaa68"
+      },
+      "constant": {
+        "color": "#ffbd80"
+      },
+      "keyword": {
+        "color": "#ffa181"
+      },
+      "keyword.declaration": {
+        "color": "#ffa181"
+      },
+      "keyword.import": {
+        "color": "#ffa181"
+      },
+      "operator": {
+        "color": "#cccfd4"
+      },
+      "function": {
+        "color": "#76dafa"
+      },
+      "type": {
+        "color": "#f3d97d"
+      },
+      "variable": {
+        "color": "#e7e8e3"
+      },
+      "variable.parameter": {
+        "color": "#d6bafa"
+      },
+      "variable.special": {
+        "color": "#ff9dbd"
+      },
+      "property": {
+        "color": "#b2caff"
+      },
+      "punctuation": {
+        "color": "#bbc0c8"
+      },
+      "tag": {
+        "color": "#76dafa"
+      },
+      "attribute": {
+        "color": "#f3d97d"
+      },
+      "namespace": {
+        "color": "#c9bdff"
+      },
+      "title": {
+        "color": "#d3fa38",
+        "font_weight": 700
+      },
+      "emphasis": {
+        "color": "#dadddf",
+        "font_style": "italic"
+      },
+      "emphasis.strong": {
+        "color": "#f5f6ed",
+        "font_weight": 700
+      },
+      "link_uri": {
+        "color": "#76dafa"
+      },
+      "text.literal": {
+        "color": "#c0e683"
+      },
+      "diff.plus": {
+        "color": "#85e598"
+      },
+      "diff.minus": {
+        "color": "#ff8897"
+      }
+    },
+    "light": {
+      "foreground": {
+        "color": "#262729"
+      },
+      "comment": {
+        "color": "#65676c",
+        "font_style": "italic"
+      },
+      "string": {
+        "color": "#436807"
+      },
+      "string.escape": {
+        "color": "#8a420a"
+      },
+      "string.regex": {
+        "color": "#a22050"
+      },
+      "number": {
+        "color": "#9f4300"
+      },
+      "boolean": {
+        "color": "#9f4300"
+      },
+      "constant": {
+        "color": "#944100"
+      },
+      "keyword": {
+        "color": "#a6320b"
+      },
+      "keyword.declaration": {
+        "color": "#a6320b"
+      },
+      "keyword.import": {
+        "color": "#a6320b"
+      },
+      "operator": {
+        "color": "#495160"
+      },
+      "function": {
+        "color": "#005d8e"
+      },
+      "type": {
+        "color": "#835a00"
+      },
+      "variable": {
+        "color": "#262729"
+      },
+      "variable.parameter": {
+        "color": "#6d388d"
+      },
+      "variable.special": {
+        "color": "#a2215e"
+      },
+      "property": {
+        "color": "#304fa0"
+      },
+      "punctuation": {
+        "color": "#535861"
+      },
+      "tag": {
+        "color": "#005d8e"
+      },
+      "attribute": {
+        "color": "#835a00"
+      },
+      "namespace": {
+        "color": "#653d91"
+      },
+      "title": {
+        "color": "#475f04",
+        "font_weight": 700
+      },
+      "emphasis": {
+        "color": "#3b3e43",
+        "font_style": "italic"
+      },
+      "emphasis.strong": {
+        "color": "#14171a",
+        "font_weight": 700
+      },
+      "link_uri": {
+        "color": "#005d8e"
+      },
+      "text.literal": {
+        "color": "#436807"
+      },
+      "diff.plus": {
+        "color": "#126135"
+      },
+      "diff.minus": {
+        "color": "#ad153e"
+      }
+    }
+  },
+  "css": "/* Sixth Street FM. Keep all decorative paint inside the app's own surfaces. */\n:root {\n  --fm-ink: #101114;\n  --fm-lime: #d3fa38;\n  --fm-orange: #ff7436;\n  --fm-panel: #e7e8e1;\n  --fm-dot: #20222415;\n  --fm-groove: #39382c0c;\n  --fm-shadow: #101114;\n  --fm-type: #293300;\n  --fm-inline: #005578;\n  --fm-inline-bg: #def0f4;\n  --fm-vinyl: 0.24;\n}\n:root.dark {\n  --fm-panel: #282a2f;\n  --fm-vinyl: 0.65;\n  --fm-dot: #ffffff17;\n  --fm-groove: #ffffff09;\n  --fm-shadow: #070809;\n  --fm-type: #d3fa38;\n  --fm-inline: #93e0ff;\n  --fm-inline-bg: #213039;\n}\n\n@media (forced-colors: none) {\n  /* The selected station takes the bright ink. Status icons keep their own colors. */\n  [data-app-sidebar] [data-slot=\"sidebar-inner\"] {\n    background-image:\n      linear-gradient(158deg, transparent 18%, var(--app-theme-sidebar) 45% 73%, transparent 102%),\n      radial-gradient(var(--fm-dot) 0.85px, transparent 1px);\n    background-size: 100% 100%, 5px 5px;\n    box-shadow: inset -2px 0 var(--fm-shadow);\n  }\n  [data-thread-item] [data-sidebar-row] {\n    border-radius: 14px;\n  }\n  [data-thread-item] [data-testid=\"sidebar-row-card\"]:not([aria-current]):not(:hover):not(:focus-visible) {\n    background-image: linear-gradient(115deg, color-mix(in srgb, var(--app-theme-sidebar-control-surface) 65%, transparent), transparent);\n    box-shadow: inset 0 0 0 1px var(--app-theme-sidebar-border);\n  }\n  [data-thread-item] [aria-current]:not([aria-current=\"false\"]) {\n    --contrast-foreground: var(--fm-ink);\n    --contrast-sidebar-foreground: var(--fm-ink);\n    --contrast-sidebar-muted-foreground: #3b451e;\n    --contrast-secondary-label: #3b451e;\n    --contrast-muted-foreground: #3b451e;\n    --sidebar-row-active: var(--fm-lime);\n    color: var(--fm-ink);\n    background-color: var(--fm-lime);\n    background-image:\n      linear-gradient(123deg, transparent 70%, #fffff55c 70% 74%, transparent 74% 76%, #fffff53d 76% 87%, transparent 87%),\n      linear-gradient(110deg, #deff48, #cafa29);\n    box-shadow: inset 0 0 0 2px var(--fm-ink), 0 2px var(--fm-shadow);\n  }\n  [data-thread-item] [aria-current=\"page\"] span[dir] {\n    color: var(--fm-ink);\n    font-weight: 800;\n    letter-spacing: -0.012em;\n  }\n  [data-thread-item] [aria-current]:focus-visible {\n    outline: 2px solid var(--fm-orange);\n    outline-offset: 1px;\n  }\n\n  /* The mark is a flex item, so it never covers a thread or a footer control. */\n  @media (min-width: 900px) and (min-height: 720px) {\n    [data-app-sidebar] [data-slot=\"sidebar-footer\"]::before {\n      content: \"\";\n      pointer-events: none;\n      display: block;\n      flex: none;\n      height: clamp(58px, 8.4vh, 90px);\n      background: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20432%20168%22%20fill%3D%22%230c0e11%22%3E%3Ctitle%3ESixth%20Street%20FM%3C%2Ftitle%3E%3Cdefs%3E%3Cpath%20id%3D%22s%22%20d%3D%22M7%200H36V11H13V17H30L36%2023V40L29%2047H0V36H23V30H6L0%2024V7Z%22%2F%3E%3Cpath%20id%3D%22t%22%20d%3D%22M0%200H36V12H25V47H11V12H0Z%22%2F%3E%3Cpath%20id%3D%22e%22%20d%3D%22M0%200H33V11H14V18H30V29H14V36H33V47H0Z%22%2F%3E%3Cpath%20id%3D%22r%22%20fill-rule%3D%22evenodd%22%20d%3D%22M0%200H30L37%207V24L30%2030L39%2047H24L16%2031H14V47H0ZM14%2011V21H24V11Z%22%2F%3E%3C%2Fdefs%3E%3Cg%20transform%3D%22rotate%28-5%20222%2084%29%22%3E%3Cpath%20fill%3D%22%230c0e11%22%20stroke%3D%22%23faf9e9%22%20stroke-linejoin%3D%22round%22%20stroke-width%3D%227%22%0A%20%20%20%20%20%20d%3D%22M126%2035H166L171%2019H414L399%2078H407L386%20149H264L267%20140H151L144%20146H93Z%22%2F%3E%3Cg%20transform%3D%22translate%28176%2028%29%20skewX%28-13%29%22%3E%3Cg%20fill%3D%22%23fcfbe9%22%3E%3Cuse%20href%3D%22%23s%22%2F%3E%3Cpath%20d%3D%22M40%200H55V47H40ZM58%200H73L79%2013L86%200H101L88%2023L101%2047H85L79%2034L72%2047H57L71%2023Z%22%2F%3E%3Cuse%20href%3D%22%23t%22%20x%3D%22102%22%2F%3E%3Cpath%20d%3D%22M142%200H156V17H167V0H181V47H167V29H156V47H142Z%22%2F%3E%3C%2Fg%3E%3Cpath%20fill%3D%22%23ff7234%22%20d%3D%22M185%203H230V46H185Z%22%2F%3E%3Cpath%20d%3D%22M189%2012H204V18H196V22H203V28H196V37H189ZM206%2012H212L216%2021L220%2012H226V37H220V25L216%2033L212%2025V37H206Z%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%23d3fa38%22%20transform%3D%22translate%28162%2081%29%20skewX%28-13%29%22%3E%3Cuse%20href%3D%22%23s%22%2F%3E%3Cuse%20href%3D%22%23t%22%20x%3D%2239%22%2F%3E%3Cuse%20href%3D%22%23r%22%20x%3D%2278%22%2F%3E%3Cuse%20href%3D%22%23e%22%20x%3D%22119%22%2F%3E%3Cuse%20href%3D%22%23e%22%20x%3D%22155%22%2F%3E%3Cuse%20href%3D%22%23t%22%20x%3D%22191%22%2F%3E%3C%2Fg%3E%3Cpath%20fill%3D%22%23ff7234%22%20d%3D%22M282%20133H380L377%20142H304Z%22%2F%3E%3Cpath%20fill%3D%22%23f9faef%22%20d%3D%22M390%2084H421L388%2091ZM387%2096H404L385%20103Z%22%2F%3E%3C%2Fg%3E%3Cg%20transform%3D%22rotate%28-10%2088%2089%29%22%20stroke%3D%22%230c0e11%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20fill%3D%22%23f8f8eb%22%20stroke%3D%22%23f8f8eb%22%20stroke-width%3D%2215%22%20d%3D%22M23%2068Q29%2010%2091%2016Q143%2016%20148%2075L158%2083V115L128%20121L120%20140H42L34%20119H15L11%2078Z%22%2F%3E%3Cpath%20fill%3D%22none%22%20stroke-width%3D%2216%22%20d%3D%22M25%2087Q21%2016%2087%2016Q149%2016%20146%2087%22%2F%3E%3Cpath%20fill%3D%22none%22%20stroke%3D%22%23ff7336%22%20stroke-width%3D%226%22%20d%3D%22M25%2083Q25%2015%2087%2015Q145%2015%20145%2083%22%2F%3E%3Cpath%20fill%3D%22%23d3fa38%22%20stroke-width%3D%228%22%20d%3D%22M34%2054L45%2044H127L140%2056V123L129%20137H41L32%20125Z%22%2F%3E%3Crect%20x%3D%2242%22%20y%3D%2255%22%20width%3D%2288%22%20height%3D%2252%22%20rx%3D%2222%22%20stroke%3D%22none%22%2F%3E%3Cg%20fill%3D%22%23fbfbea%22%20stroke%3D%22none%22%3E%3Cpath%20d%3D%22M58%2083L72%2065H81L68%2082H78L60%20100H53L65%2083Z%22%2F%3E%3Cpath%20d%3D%22M93%2083L107%2065H116L103%2082H113L95%20100H88L100%2083Z%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M57%20135L64%20116H108L115%20135Z%22%20stroke-width%3D%226%22%2F%3E%3Cpath%20stroke%3D%22%23fffcec%22%20stroke-width%3D%224%22%20d%3D%22M71%20125H76M95%20125H100%22%2F%3E%3Cg%20fill%3D%22%23ff7234%22%20stroke-width%3D%228%22%3E%3Crect%20x%3D%2211%22%20y%3D%2272%22%20width%3D%2225%22%20height%3D%2244%22%20rx%3D%2210%22%2F%3E%3Crect%20x%3D%22135%22%20y%3D%2272%22%20width%3D%2225%22%20height%3D%2244%22%20rx%3D%2210%22%2F%3E%3C%2Fg%3E%3Cpath%20stroke%3D%22%23fffbe9%22%20stroke-width%3D%224%22%20d%3D%22M20%2083V98M151%2083V98%22%2F%3E%3C%2Fg%3E%3Cpath%20fill%3D%22%23ff7836%22%20stroke%3D%22%23111215%22%20stroke-width%3D%223%22%20d%3D%22M33%2012L41%2030L60%2033L42%2040L37%2060L29%2042L9%2039L27%2031Z%22%2F%3E%3Cpath%20fill%3D%22%23fffce8%22%20d%3D%22M120%2011L124%2023L137%2026L125%2031L122%2043L117%2031L104%2028L116%2023Z%22%2F%3E%3C%2Fsvg%3E\") center / contain no-repeat;\n      margin-block: 4px;\n    }\n  }\n\n  html[data-theme-id] [data-chat-header] {\n    background-image:\n      linear-gradient(115deg, var(--fm-orange) 0 36%, transparent 36% 39%, var(--fm-lime) 39% 87%, transparent 87% 90%, var(--fm-lime) 90% 95%, transparent 95%),\n      repeating-linear-gradient(122deg, transparent 0 6px, var(--fm-groove) 6px 9px);\n    background-position: left bottom, right top;\n    background-size: 132px 5px, auto;\n    background-repeat: no-repeat, repeat;\n    box-shadow: inset 0 -2px var(--fm-shadow);\n  }\n  [data-chat-header] [data-slot=\"workspace-breadcrumb-text\"] {\n    font-weight: 800;\n    letter-spacing: -0.018em;\n  }\n  [data-chat-header] [aria-current] [data-slot=\"workspace-breadcrumb-text\"] {\n    font-style: italic;\n  }\n  [data-panel-layout-controls] [aria-pressed=\"true\"]:not(:disabled),\n  [data-workspace-titlebar-controls] [aria-pressed=\"true\"]:not(:disabled) {\n    background-color: var(--fm-lime) !important;\n    color: var(--fm-ink) !important;\n    border-radius: 50%;\n    box-shadow: 0 0 0 2px var(--fm-ink);\n  }\n\n  /* The record only fits in a spare right gutter. A full-width chat leaves none. */\n  [data-chat-column] [data-chat-canvas]::before {\n    content: \"\";\n    position: absolute;\n    pointer-events: none;\n    inset: 0;\n    background: radial-gradient(var(--fm-dot) 1px, transparent 1.2px) 0 0 / 6px 6px;\n    mask-image: linear-gradient(114deg, #000, transparent 12% 78%, #000);\n  }\n  @media (min-width: 1100px) and (min-height: 640px) {\n    [data-chat-column] [data-chat-canvas]::after {\n      content: \"\";\n      position: absolute;\n      pointer-events: none;\n      right: 0;\n      bottom: 5%;\n      --fm-gutter: calc((100% - var(--chat-content-max-width, 100%) + var(--chat-lane-inset-end, 0px) - var(--chat-lane-inset-start, 0px)) / 2);\n      width: clamp(0px, var(--fm-gutter) - 2.75rem, min(274px, 31vh));\n      aspect-ratio: 1 / 1.41;\n      max-height: 48%;\n      background: url(\"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%22-285%20-285%20570%20570%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22sheen%22%20x2%3D%221%22%20y2%3D%22.6%22%3E%3Cstop%20stop-color%3D%22%23707479%22%2F%3E%3Cstop%20offset%3D%22.25%22%20stop-color%3D%22%2315171b%22%2F%3E%3Cstop%20offset%3D%22.45%22%20stop-color%3D%22%2308090c%22%2F%3E%3Cstop%20offset%3D%22.72%22%20stop-color%3D%22%23282a31%22%2F%3E%3Cstop%20offset%3D%22.92%22%20stop-color%3D%22%23090a0b%22%2F%3E%3C%2FlinearGradient%3E%3Cpath%20id%3D%22ticks%22%20d%3D%22M0-264V-255M7-264V-259M14-264V-259M21-263V-258M28-262V-257M35-262V-257M41-260V-255M48-259V-254M55-258V-253M62-256V-251%22%2F%3E%3Cg%20id%3D%22track%22%3E%3Cuse%20href%3D%22%23ticks%22%2F%3E%3Cuse%20href%3D%22%23ticks%22%20transform%3D%22rotate%2815%29%22%2F%3E%3Cuse%20href%3D%22%23ticks%22%20transform%3D%22rotate%2830%29%22%2F%3E%3Cuse%20href%3D%22%23ticks%22%20transform%3D%22rotate%2845%29%22%2F%3E%3Cuse%20href%3D%22%23ticks%22%20transform%3D%22rotate%2860%29%22%2F%3E%3Cuse%20href%3D%22%23ticks%22%20transform%3D%22rotate%2875%29%22%2F%3E%3C%2Fg%3E%3Cg%20id%3D%22grooves%22%3E%3Ccircle%20r%3D%22110%22%2F%3E%3Ccircle%20r%3D%22115%22%2F%3E%3Ccircle%20r%3D%22120%22%2F%3E%3Ccircle%20r%3D%22125%22%2F%3E%3Ccircle%20r%3D%22130%22%2F%3E%3Ccircle%20r%3D%22135%22%2F%3E%3Ccircle%20r%3D%22140%22%2F%3E%3Ccircle%20r%3D%22145%22%2F%3E%3Ccircle%20r%3D%22150%22%2F%3E%3Ccircle%20r%3D%22155%22%2F%3E%3Ccircle%20r%3D%22160%22%2F%3E%3Ccircle%20r%3D%22165%22%2F%3E%3C%2Fg%3E%3C%2Fdefs%3E%3Ccircle%20r%3D%22279%22%20fill%3D%22url%28%23sheen%29%22%20stroke%3D%22%23060708%22%20stroke-width%3D%228%22%2F%3E%3Cpath%20fill%3D%22%23b2bac4%22%20opacity%3D%22.12%22%20d%3D%22M0%200L-226-154A274%20274%200%200%201-133-239ZM0%200L226%20154A274%20274%200%200%201%20133%20239Z%22%2F%3E%3Cpath%20fill%3D%22%23ccd1d9%22%20opacity%3D%22.12%22%20d%3D%22M0%200L-107-251A274%20274%200%200%201-93-257ZM0%200L107%20251A274%20274%200%200%201%2093%20257Z%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%239b9ca4%22%3E%3Cg%20stroke-width%3D%222%22%3E%3Cuse%20href%3D%22%23track%22%2F%3E%3Cuse%20href%3D%22%23track%22%20transform%3D%22rotate%2890%29%22%2F%3E%3Cuse%20href%3D%22%23track%22%20transform%3D%22rotate%28180%29%22%2F%3E%3Cuse%20href%3D%22%23track%22%20transform%3D%22rotate%28270%29%22%2F%3E%3C%2Fg%3E%3Cg%20opacity%3D%22.44%22%3E%3Ccircle%20r%3D%22272%22%2F%3E%3Ccircle%20r%3D%22245%22%2F%3E%3Ccircle%20r%3D%22239%22%2F%3E%3Ccircle%20r%3D%22232%22%2F%3E%3Cuse%20href%3D%22%23grooves%22%2F%3E%3Cuse%20href%3D%22%23grooves%22%20transform%3D%22scale%281.36%29%22%2F%3E%3Ccircle%20r%3D%22102%22%2F%3E%3Ccircle%20r%3D%2296%22%2F%3E%3C%2Fg%3E%3C%2Fg%3E%3Ccircle%20fill%3D%22%23d3fa38%22%20r%3D%2287%22%2F%3E%3Cg%20transform%3D%22rotate%28-15%29%22%3E%3Cpath%20fill%3D%22%23131518%22%20fill-rule%3D%22evenodd%22%20d%3D%22M-58-35H-5V36H-58ZM-38-19V20H-25V-19ZM5-35H57V-18H26V-8H58V36H5ZM26%206V20H38V6Z%22%2F%3E%3Cpath%20d%3D%22M-35-48H35M-35%2049H-13M-7%2049H35%22%20fill%3D%22none%22%20stroke%3D%22%23131518%22%20stroke-width%3D%225%22%2F%3E%3Cpath%20fill%3D%22%23ff6f21%22%20d%3D%22M-8-81H8L0-66Z%22%2F%3E%3C%2Fg%3E%3Ccircle%20fill%3D%22%2307080a%22%20stroke%3D%22%23fff%22%20stroke-width%3D%222%22%20r%3D%229%22%2F%3E%3C%2Fsvg%3E\") left center / auto 100% no-repeat;\n      opacity: var(--fm-vinyl);\n      z-index: 0;\n    }\n  }\n  [data-thread-details-card] {\n    border-radius: 18px;\n    box-shadow: 0 0 0 2px var(--fm-shadow), 0 4px var(--fm-shadow);\n    background-image: linear-gradient(120deg, transparent 0 60%, var(--fm-orange) 60% 68%, transparent 68% 71%, var(--fm-orange) 71% 93%, transparent 93%);\n    background-position: right 14px top;\n    background-size: 134px 4px;\n    background-repeat: no-repeat;\n  }\n\n  /* A sender tag on the right, outside the text column. */\n  [data-user-message-bubble] {\n    border-radius: 19px 19px 5px 19px;\n    background-image: linear-gradient(115deg, transparent 28%, var(--fm-orange) 28% 45%, transparent 45% 54%, var(--fm-orange) 54% 100%);\n    background-repeat: no-repeat;\n    background-position: right 2px bottom 2px;\n    background-size: 39px 5px;\n    box-shadow: inset 0 0 0 2px var(--fm-shadow), 0 2px var(--fm-shadow);\n  }\n  [data-message-role=\"assistant\"] .chat-markdown :is(h1, h2, h3) {\n    font-weight: 850;\n    font-style: italic;\n    letter-spacing: -0.025em;\n    color: var(--app-theme-text);\n  }\n  [data-message-role=\"assistant\"] .chat-markdown :is(h1, h2, h3)::before {\n    content: \"\";\n    display: inline-block;\n    width: 0.56em;\n    height: 0.85em;\n    margin-inline: 0.12em 0.5em;\n    transform: skewX(-18deg);\n    background: linear-gradient(90deg, var(--fm-orange) 0 30%, transparent 30% 45%, var(--fm-type) 45%);\n    vertical-align: -0.035em;\n  }\n  [data-message-role=\"assistant\"] .chat-markdown a:not(:has([data-slot])) {\n    color: var(--app-theme-update-foreground);\n    text-decoration: underline;\n    text-underline-offset: 0.18em;\n  }\n  [data-message-role=\"assistant\"] .chat-markdown li::marker {\n    color: var(--app-theme-accent);\n    font-weight: 800;\n  }\n  [data-message-role=\"assistant\"] .chat-markdown :not(pre) > code {\n    color: var(--fm-inline);\n    background: var(--fm-inline-bg);\n    border-radius: 5px;\n  }\n  html[data-theme-id] .chat-markdown .chat-markdown-codeblock {\n    border-radius: 14px;\n    box-shadow: 0 0 0 2px var(--fm-shadow), 0 4px var(--fm-shadow);\n  }\n  html[data-theme-id] .chat-markdown .chat-markdown-codeblock-header {\n    padding-bottom: 3px;\n    background:\n      repeating-linear-gradient(118deg, var(--fm-groove) 0 4px, transparent 4px 8px),\n      var(--fm-panel);\n    box-shadow: inset 0 -2px var(--fm-shadow);\n  }\n\n  [data-chat-composer-main-surface] {\n    border-radius: 21px;\n    box-shadow: 0 0 0 2px var(--fm-shadow), 0 5px var(--fm-shadow);\n  }\n  [data-chat-composer-main-surface]:focus-within {\n    box-shadow: 0 0 0 2px var(--app-theme-focus), 0 5px var(--fm-shadow);\n  }\n  [data-chat-composer-surface] {\n    border-radius: inherit;\n    background-image: repeating-linear-gradient(115deg, var(--fm-ink) 0 4px, var(--fm-lime) 4px 10px);\n    background-size: 75px 5px;\n    background-position: right 25px top;\n    background-repeat: no-repeat;\n  }\n  [data-chat-composer-form] button[type=\"submit\"]:enabled {\n    box-shadow: 0 0 0 2px var(--fm-ink), 0 3px var(--fm-ink);\n  }\n  [data-chat-composer-form] button[type=\"submit\"]:disabled {\n    color: var(--app-theme-accent);\n    background-color: var(--app-theme-accent-surface);\n    box-shadow: inset 0 0 0 1px var(--app-theme-accent);\n  }\n  [data-thread-terminal-drawer] {\n    border-top: 2px solid var(--fm-shadow);\n  }\n  :is([data-slot=\"menu-popup\"], [data-slot=\"select-popup\"], [data-slot=\"popover-popup\"], [data-slot=\"dialog-popup\"]) {\n    border-radius: 14px;\n    box-shadow: 0 0 0 2px var(--fm-shadow), 0 4px var(--fm-shadow), 0 12px 30px #0003;\n  }\n}"
+}
